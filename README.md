@@ -6,6 +6,9 @@
 
 Windows · Steam **1.11.11** · 单机自定义战斗 / Single-player Custom Battle
 
+[Steam 创意工坊 · 订阅 48 单位编队 / Subscribe to the army preset](https://steamcommunity.com/sharedfiles/filedetails/?id=3858111874)  
+工坊仅提供编队，请先安装上方的模组。 / The Workshop item contains the army preset only. Install the mod above first.
+
 ## 安装
 
 1. 退出游戏，确认已安装 [Node.js](https://nodejs.org/) 22 或更高版本。
