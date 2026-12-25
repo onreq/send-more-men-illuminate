@@ -2,9 +2,9 @@
 
 为《SEND MORE MEN》添加了来自《绝地潜兵 2》的光能者。无票者冲在最前面，猎杀器迈着三条长腿从后面跟上。要是听见守望者拉响警报，抬头看看，三艘穿梭舰正往战场赶来。
 
-**[下载 Illuminate-v1.5.11.zip / Download](https://github.com/onreq/send-more-men-illuminate/raw/main/downloads/v1.5.11/Illuminate-v1.5.11.zip)**　·　[SHA-256](downloads/v1.5.11/Illuminate-v1.5.11.zip.sha256)
+**[下载 Illuminate-v1.5.12.zip / Download](https://github.com/onreq/send-more-men-illuminate/raw/main/downloads/v1.5.12/Illuminate-v1.5.12.zip)**　·　[SHA-256](downloads/v1.5.12/Illuminate-v1.5.12.zip.sha256)
 
-Windows · Steam **1.12.6** · 单机自定义战斗 / Single-player Custom Battle
+Windows · Steam **1.12.11** · 单机自定义战斗 / Single-player Custom Battle
 
 [Steam 创意工坊 · 订阅 48 单位编队 / Subscribe to the army preset](https://steamcommunity.com/sharedfiles/filedetails/?id=3858111874)  
 工坊仅提供编队，请先安装上方的模组。 / The Workshop item contains the army preset only. Install the mod above first.
@@ -12,15 +12,15 @@ Windows · Steam **1.12.6** · 单机自定义战斗 / Single-player Custom Batt
 ## 安装
 
 1. 退出游戏，确认已安装 [Node.js](https://nodejs.org/) 22 或更高版本。
-2. 下载上方的 `Illuminate-v1.5.11.zip`，完整解压。进入 `Illuminate` 文件夹，保留里面的 `src` 和 `tools`。
+2. 下载上方的 `Illuminate-v1.5.12.zip`，完整解压。进入 `Illuminate` 文件夹，保留里面的 `src` 和 `tools`。
 3. 双击 `安装或还原.cmd`，按 **1** 安装或更新。如果找不到游戏，把含有 `SendMoreMen.exe` 的游戏文件夹拖到这个脚本上。
 4. 启动游戏，进入「自定义战斗 → 更换军队 → 科幻 → 光能者」。可独立使用，无需订阅创意工坊。工坊提供的是预设编队。
 
 退出游戏后按 **2** 可单独卸载光能者，按 **3** 可校验文件并模拟还原。请保留游戏 `resources` 下的原版备份和模组登记表。混装时请使用对应游戏版本的安装包。
 
-## v1.5.11 带来了什么
+## v1.5.12 带来了什么
 
-本版适配 Steam 1.12.6。利维坦、守望者和飞行中的崇高监视者都会计入在场人数，援军系统会据此计算剩余名额和战损。开启「有限弹药」后，监视者、崇高监视者和新月监视者各有 24 发弹药。连射也会逐发扣弹。弹药打光后，崇高监视者会落地，和其他监视者一起近战。
+本版适配 Steam 1.12.11。手动接管猎杀器后，可以蓄力扫射或近距离放电。交还 AI 后仍需等待武器冷却。守望者放电会跳过运输直升机里的乘客。开启「有限弹药」后，监视者、崇高监视者和新月监视者各有 24 发弹药。连射也会逐发扣弹。弹药打光后，崇高监视者会落地，和其他监视者一起近战。
 
 崇高监视者的四连射每一发都有变化，新月监视者换了炮声。猎杀器迈步、蓄力、光束和电弧都有新的声音。被击毁时，先是关节断裂，随后机身砸地，碎片才接连落下。
 
@@ -44,19 +44,19 @@ Windows · Steam **1.12.6** · 单机自定义战斗 / Single-player Custom Batt
 ## Installation
 
 1. Close the game and install [Node.js](https://nodejs.org/) 22 or later.
-2. Download **Illuminate-v1.5.11.zip** above. Extract the entire archive and keep the `src` and `tools` folders inside `Illuminate`.
+2. Download **Illuminate-v1.5.12.zip** above. Extract the entire archive and keep the `src` and `tools` folders inside `Illuminate`.
 3. Run `Install-or-Restore.cmd` and press **1** to install or update. If the installer cannot find the game, drag the folder containing `SendMoreMen.exe` onto the script.
 4. In Custom Battle, change the army and choose **Sci-Fi → Illuminate**. No other mods or Workshop subscriptions are required.
 
 With the game closed, press **2** to remove only Illuminate or **3** to verify the files and simulate a restore. Keep the original backup and mod registry in the game's `resources` folder. Use matching installers after each game update.
 
-## What's in v1.5.11
+## What's in v1.5.12
 
-Leviathans, Watchers and airborne Elevated Overseers count toward the field limit and the losses that trigger reinforcements.
+Take control of a Harvester to charge its sweeping beam or fire an electric arc at close range. The cooldown carries over to the AI. Watcher discharges skip passengers aboard transport helicopters.
 
-The Illuminate from *Helldivers 2* join SEND MORE MEN on Steam 1.12.6. The default army fields 48 troops across eight fearless unit types. Watchers call in three Warp Ships and share an 18-second cooldown per side. The Leviathan brings four beam cannons and ten bomb dispensers. Its hull follows the turn section by section.
+The Illuminate from *Helldivers 2* join SEND MORE MEN on Steam 1.12.11. The default army fields 48 troops across eight fearless unit types. Watchers call in three Warp Ships and share an 18-second cooldown per side. The Leviathan brings four beam cannons and ten bomb dispensers. Its hull follows the turn section by section.
 
-After updating to Steam 1.12.6, close the game and choose **1** in the new installer. Your Workshop subscription still works.
+After updating to Steam 1.12.11, close the game and choose **1** in the new installer. Your Workshop subscription still works.
 
 With Limited Ammo on, Overseers, Elevated Overseers and Crescent Overseers carry 24 rounds each. Every shot in a burst counts. When their ammo runs out, Elevated Overseers land and join the others in melee.
 
